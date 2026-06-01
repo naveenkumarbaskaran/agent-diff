@@ -1,0 +1,33 @@
+<svg width="800" height="200" viewBox="0 0 800 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117"/>
+      <stop offset="100%" style="stop-color:#1a2332"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#f97316"/>
+      <stop offset="100%" style="stop-color:#ef4444"/>
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="800" height="200" fill="url(#bg)" rx="12"/>
+  <!-- Decorative diff symbols top-left -->
+  <text x="24" y="44" font-family="monospace" font-size="18" fill="#f97316" opacity="0.5">+</text>
+  <text x="24" y="66" font-family="monospace" font-size="18" fill="#ef4444" opacity="0.5">-</text>
+  <text x="24" y="88" font-family="monospace" font-size="18" fill="#f97316" opacity="0.3">+</text>
+  <!-- Decorative diff symbols top-right -->
+  <text x="758" y="44" font-family="monospace" font-size="18" fill="#ef4444" opacity="0.5">-</text>
+  <text x="758" y="66" font-family="monospace" font-size="18" fill="#f97316" opacity="0.5">+</text>
+  <text x="758" y="88" font-family="monospace" font-size="18" fill="#ef4444" opacity="0.3">-</text>
+  <!-- Title -->
+  <text x="400" y="100" font-family="monospace" font-size="52" font-weight="bold"
+        text-anchor="middle" fill="url(#title)">agent-diff</text>
+  <!-- Subtitle -->
+  <text x="400" y="138" font-family="monospace" font-size="15"
+        text-anchor="middle" fill="#8b949e">PR Reviewer Built for AI-Generated Code</text>
+  <!-- Bottom accent bar -->
+  <rect x="0" y="188" width="800" height="12" rx="0" fill="url(#title)" opacity="0.8"/>
+  <rect x="0" y="192" width="800" height="8" rx="0" fill="url(#bg)"/>
+  <rect x="0" y="193" width="800" height="7" rx="0"
+        fill="url(#title)" opacity="0.4"/>
+</svg>
