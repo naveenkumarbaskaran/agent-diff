@@ -1,0 +1,28 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "agent-diff"
+version = "1.0.0"
+description = "PR reviewer built for AI-generated code — detects over-building, under-building, and agent anti-patterns"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+authors = [{name = "Naveen Kumar Baskaran", email = "naveenkb142@gmail.com"}]
+keywords = ["ai", "code-review", "agents", "claude", "diff", "pr-review", "developer-tools"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.11",
+]
+dependencies = []
+
+[project.scripts]
+agent-diff = "agent_diff.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
